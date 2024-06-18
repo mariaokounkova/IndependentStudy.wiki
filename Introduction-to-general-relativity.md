@@ -1,0 +1,2 @@
+* [OpenStax Astronomy Chapter 24](https://openstax.org/books/astronomy/pages/24-thinking-ahead) (Black Holes and Curved Spacetime) 
+* Gravity: An Introduction to Einstein's General Relativity by Hartle: 

@@ -1,10 +1,8 @@
-# Info for Summer 2024 Independent Study
+## Info for Summer 2024 Independent Study
 
-# Schedule for Summer 2024 Independent Study
+Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change) 
 
-Monday and Thursday meetings are 1 pm - 4 pm in E104 (room subject to change) 
-
-## Week 1 (06/24 - 06/28): Introduction to general relativity
+### Week 1 (06/24 - 06/28): Introduction to general relativity
 
 Reading: [Introduction to general relativity](https://github.com/mariaokounkova/IndependentStudy/wiki/Introduction-to-general-relativity)
 
@@ -14,5 +12,5 @@ Reading: [Introduction to general relativity](https://github.com/mariaokounkova/
 
 **Thursday:** Discussing our general relativity reading questions! 
 
-## Week 2: Introduction to gravitational waves 
+### Week 2: Introduction to gravitational waves 
 

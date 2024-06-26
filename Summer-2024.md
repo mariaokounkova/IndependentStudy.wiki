@@ -11,13 +11,14 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
 - Getting SXS research accounts
 - Introduction to General Relativity lecture by Masha ([Masha's General Relativity lecture slides](https://drive.google.com/file/d/15hErTDPcFCb_EKSvQQyd3VOsKHRTTl_f/view?usp=drive_link))
 
-**Tuesday:** Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111) (volunteers: )
+**Tuesday:** 
+- Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111)
 
 **Thursday:** 
 
-_Reading Prep:_
-    - _[OpenStax Astronomy Chapter 24](https://openstax.org/books/astronomy/pages/24-thinking-ahead) (Black Holes and Curved Spacetime)_
-- _Gravity: An Introduction to Einstein's General Relativity by Hartle: Chapters 1, 2, 3 ([pdf available here](https://drive.google.com/file/d/1hpAM6MmW6NV0Qw6Q4qyAG_5372LQpfm5/view?usp=sharing), [or purchase the book](https://www.amazon.com/Gravity-Introduction-Einsteins-General-Relativity/dp/0805386629))_
+- _Reading Prep:_
+   - _[OpenStax Astronomy Chapter 24](https://openstax.org/books/astronomy/pages/24-thinking-ahead) (Black Holes and Curved Spacetime)_
+   - _Gravity: An Introduction to Einstein's General Relativity by Hartle: Chapters 1, 2, 3 ([pdf available here](https://drive.google.com/file/d/1hpAM6MmW6NV0Qw6Q4qyAG_5372LQpfm5/view?usp=sharing), [or purchase the book](https://www.amazon.com/Gravity-Introduction-Einsteins-General-Relativity/dp/0805386629))_
 
 - Discussing our general relativity and Caltech group meeting reading questions!
 - Joining the SXS Slack 
@@ -27,6 +28,8 @@ _Reading Prep:_
 ### Week 2: Introduction to gravitational waves
 
 **Monday:** 
+- _Reading Prep:_
+   - _Hartle: Chapter 6, 7, 8_
 
 
 

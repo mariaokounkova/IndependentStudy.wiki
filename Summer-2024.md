@@ -22,14 +22,18 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
 
 - Discussing our general relativity and Caltech group meeting reading questions!
 - Joining the SXS Slack 
-- Black holes lecture by Masha
+- Black holes lecture by Masha ([Masha's compact object lecture slides](https://drive.google.com/file/d/16jxOwmb-8gYmRY5Q97H2JyBrAkVJzryH/view?usp=drive_link))
 
 *** 
 ### Week 2: Introduction to gravitational waves
 
 **Monday:** 
 - _Reading Prep:_
-   - _Hartle: Chapter 6, 7_
+   - _Hartle: Chapters 6, 7_
+   - [Astrobites Guide to Gravitational Waves](https://astrobites.org/2023/11/08/guide-to-gravitational-waves/)
+
+- _Coding Prep:_
+   - Set up a coding environment to be able to run Python code and install python packages using pip (like ```pip install --user matplotlib``` for example) 
 
 
 

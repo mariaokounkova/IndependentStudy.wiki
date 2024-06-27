@@ -29,7 +29,7 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
 
 **Monday:** 
 - _Reading Prep:_
-   - _Hartle: Chapter 6, 7, 8_
+   - _Hartle: Chapter 6, 7_
 
 
 

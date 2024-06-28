@@ -9,7 +9,7 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
 - Getting to know each other
 - Joining the Github 
 - Getting SXS research accounts
-- Introduction to General Relativity lecture by Masha ([Masha's General Relativity lecture slides](https://drive.google.com/file/d/15hErTDPcFCb_EKSvQQyd3VOsKHRTTl_f/view?usp=drive_link))
+- Introduction to General Relativity lecture by Mash: [Masha's General Relativity lecture slides](https://drive.google.com/file/d/15hErTDPcFCb_EKSvQQyd3VOsKHRTTl_f/view?usp=drive_link) (and [Masha's Newtonian gravity lecture slides just in case](https://drive.google.com/file/d/17XP-ojd8kKyciPgKiQ4HqwGocRAR1hJm/view?usp=drive_link))
 
 **Tuesday:** 
 - Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111)
@@ -34,6 +34,9 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
 
 - _Coding Prep:_
    - Set up a coding environment to be able to run Python code and install python packages using pip (like ```pip install --user matplotlib``` for example) 
+
+**Tuesday:** 
+- Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111)
 
 
 

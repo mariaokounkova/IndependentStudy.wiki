@@ -21,7 +21,7 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
    - _Gravity: An Introduction to Einstein's General Relativity by Hartle: Chapters 1, 2, 3 ([pdf available here](https://drive.google.com/file/d/1hpAM6MmW6NV0Qw6Q4qyAG_5372LQpfm5/view?usp=sharing), [or purchase the book](https://www.amazon.com/Gravity-Introduction-Einsteins-General-Relativity/dp/0805386629), [Masha's Hartle notes](https://drive.google.com/file/d/1qn1fI47UjYPfM1dRAmIlV66yZ_sKu2co/view?usp=sharing))_
 
 - Discussing our general relativity and Caltech group meeting reading questions!
-- Joining the SXS Slack 
+- Joining the SXS Slack ([Instructions](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Slack))
 - Black holes lecture by Masha ([Masha's compact object lecture slides](https://drive.google.com/file/d/16jxOwmb-8gYmRY5Q97H2JyBrAkVJzryH/view?usp=drive_link))
 
 *** 

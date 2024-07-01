@@ -35,6 +35,9 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
 - _Coding Prep:_
    - Set up a coding environment to be able to run Python code and install python packages using pip (like ```pip install --user matplotlib``` for example) 
 
+- Discussing Hartle chapter 6 and start of chapter 7
+- Learning about gravitational waves and numerical relativity([Masha's gravitational waves slides](https://drive.google.com/file/d/16qqJiBzwGPIjZ6ODuC2qY3bmi1qxkNdj/view?usp=drive_link))
+
 **Tuesday:** 
 - Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111)
 

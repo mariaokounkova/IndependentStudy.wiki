@@ -35,7 +35,6 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
 - _Coding Prep:_
    - Set up a coding environment to be able to run Python code and install python packages using pip (like ```pip install --user matplotlib``` for example) 
 
-- Discussing Hartle chapter 6 and start of chapter 7
 - Learning about gravitational waves and numerical relativity ([Masha's gravitational waves slides](https://drive.google.com/file/d/16qqJiBzwGPIjZ6ODuC2qY3bmi1qxkNdj/view?usp=drive_link))
 
 **Tuesday:** 
@@ -47,4 +46,4 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
    - [First gravitational waves detection paper](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.061102)
 
 - Discuss first gravitational waves detection paper
-
+- Discussing Hartle chapter 6 and start of chapter 7

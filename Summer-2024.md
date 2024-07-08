@@ -1,7 +1,7 @@
 ## Info for Summer 2024 Independent Study
 
-Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change) 
-Caltech group meetings Tuesday 12 pm - 1 pm in Cahill (also [online at this link](https://meet.google.com/tcr-kfpa-ewz) - you will need to use your `black-holes.org` account to sign in)
+- Meetings Monday and Thursday 1 pm - 4 pm in E104
+- Caltech group meetings Tuesday 12 pm - 1 pm in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111) (also [online at this link](https://meet.google.com/tcr-kfpa-ewz) - you will need to use your `black-holes.org` account to sign in)
 
 *** 
 ### Week 1: Introduction to general relativity and setup
@@ -13,7 +13,7 @@ Caltech group meetings Tuesday 12 pm - 1 pm in Cahill (also [online at this link
 - Introduction to General Relativity lecture by Masha: [Masha's General Relativity lecture slides](https://drive.google.com/file/d/15hErTDPcFCb_EKSvQQyd3VOsKHRTTl_f/view?usp=drive_link) (and [Masha's Newtonian gravity lecture slides just in case](https://drive.google.com/file/d/17XP-ojd8kKyciPgKiQ4HqwGocRAR1hJm/view?usp=drive_link))
 
 **Tuesday:** 
-- Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111)
+- Caltech group meeting at 12
 
 **Thursday:** 
 
@@ -39,7 +39,7 @@ Caltech group meetings Tuesday 12 pm - 1 pm in Cahill (also [online at this link
 - Learning about gravitational waves and numerical relativity ([Masha's gravitational waves slides](https://drive.google.com/file/d/16qqJiBzwGPIjZ6ODuC2qY3bmi1qxkNdj/view?usp=drive_link))
 
 **Tuesday:** 
-- Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111)
+- Caltech group meeting at 12
 
 
 ### Week 3: Introduction to numerical relativity
@@ -52,5 +52,11 @@ Caltech group meetings Tuesday 12 pm - 1 pm in Cahill (also [online at this link
 - Discussing Hartle chapter 6 and start of chapter 7
 
 **Tuesday:** 
-- Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111) 
+- Caltech group meeting at 12
 
+**Thursday:** 
+- _Reading Prep:_
+   - [SXS Catalog paper](https://arxiv.org/abs/1904.04831)
+
+- Set up our coding environments 
+- Discussing SXS catalog paper

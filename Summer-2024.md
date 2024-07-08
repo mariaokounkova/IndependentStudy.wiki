@@ -1,6 +1,7 @@
 ## Info for Summer 2024 Independent Study
 
 Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change) 
+Caltech group meetings Tuesday 12 pm - 1 pm in Cahill (also [online at this link](https://meet.google.com/tcr-kfpa-ewz) - you will need to use your `black-holes.org` account to sign in)
 
 *** 
 ### Week 1: Introduction to general relativity and setup
@@ -41,9 +42,15 @@ Meetings Monday and Thursday 1 pm - 4 pm in E104 (room subject to change)
 - Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111)
 
 
-**Thursday:** 
+### Week 3: Introduction to numerical relativity
+
+**Monday:** 
 - _Reading Prep:_
    - [First gravitational waves detection paper](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.116.061102)
 
 - Discuss first gravitational waves detection paper
 - Discussing Hartle chapter 6 and start of chapter 7
+
+**Tuesday:** 
+- Caltech group meeting at 12 in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111) 
+

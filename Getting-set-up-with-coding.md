@@ -76,7 +76,99 @@ which should print "Hello" :)
 
 ## Setting up with a text editor
 
+Sublime: [Download](https://www.sublimetext.com/) with a nice graphical user interface
 
+You can go old school and use `vim` 
+Here’s a short introduction to Vim:
+
+### Starting Vim
+
+1. **Open a Terminal:**
+   - On Windows, you can use Git Bash, PowerShell, or Command Prompt.
+   - On macOS or Linux, open your terminal.
+
+2. **Launch Vim:**
+   - Type `vim` followed by the name of the file you want to edit (or just `vim` to create a new file):
+     ```sh
+     vim filename.txt
+     ```
+
+### Basic Modes
+
+Vim operates in several modes, the most important of which are:
+
+1. **Normal Mode:**
+   - This is the default mode for navigation and manipulation.
+   - Press `Esc` to ensure you are in Normal mode.
+
+2. **Insert Mode:**
+   - Used for inserting text.
+   - Enter Insert mode by pressing `i`.
+   - Exit Insert mode and return to Normal mode by pressing `Esc`.
+
+3. **Command-Line Mode:**
+   - Used for executing commands like saving and exiting.
+   - Enter this mode by typing `:` while in Normal mode.
+
+### Basic Commands
+
+Here are some essential commands to get started:
+
+1. **Navigating:**
+   - `h`, `j`, `k`, `l` - Move left, down, up, and right, respectively.
+   - Arrow keys also work for navigation.
+
+2. **Inserting Text:**
+   - `i` - Enter Insert mode before the cursor.
+   - `a` - Enter Insert mode after the cursor.
+   - `o` - Open a new line below the current line and enter Insert mode.
+
+3. **Deleting Text:**
+   - `x` - Delete the character under the cursor.
+   - `dd` - Delete the entire current line.
+
+4. **Undo and Redo:**
+   - `u` - Undo the last action.
+   - `Ctrl + r` - Redo the undone action.
+
+5. **Saving and Exiting:**
+   - `:w` - Save the file.
+   - `:q` - Quit Vim.
+   - `:wq` - Save and quit.
+   - `:q!` - Quit without saving.
+
+### Example Workflow
+
+1. **Open a File:**
+   ```sh
+   vim example.txt
+   ```
+
+2. **Enter Insert Mode and Add Text:**
+   - Press `i` to enter Insert mode.
+   - Type some text, e.g., "Hello, Vim!".
+   - Press `Esc` to return to Normal mode.
+
+3. **Save the File and Quit:**
+   - Press `:` to enter Command-Line mode.
+   - Type `wq` and press `Enter` to save and quit.
+
+### Getting Help
+
+Vim has built-in help that can be very useful:
+
+- **Open Help:**
+  ```sh
+  :help
+  ```
+- **Get Help on a Specific Topic:**
+  ```sh
+  :help topic
+  ```
+
+### Conclusion
+
+Vim can seem intimidating at first due to its different modes and extensive set of commands. However, with practice, it becomes a powerful tool for efficient text editing. Start with these basic commands and gradually explore more advanced features as you become comfortable.
 
 ## Setting up ssh keys
 

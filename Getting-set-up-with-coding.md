@@ -67,6 +67,10 @@ python3
 ``` 
 in your terminal! If you don't have Python, we'll need to [install it](https://www.python.org/downloads/).
 
+Then we'll practice doing a "hello world" program in Python, with
+```
+python
+
 ## Setting up with a text editor
 
 

@@ -254,10 +254,8 @@ In your terminal and seeing if help text comes up
 ## Setting up ssh keys
 
 # Configuring your secure shell (SSH) 
-To access the SpEC source code (as well as the computer clusters to run it on), you will need to use the "secure shell", or SSH.  Assuming you are running Linux or Mac OS X on your laptop or workstation, SSH should already be installed.  
 
 ## Create your keypair
-_If you already have an SSH keypair, skip to [Share your public key](#share-your-public-key)._
 
 To start using SSH, generate a keypair as follows (replacing the placeholder `<email-address>` with your own information)
 ```

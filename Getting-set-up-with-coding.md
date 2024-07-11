@@ -240,6 +240,15 @@ Vim has built-in help that can be very useful:
   :help topic
   ```
 
+## Setting up with git
+
+Check whether you have git by doing 
+
+```
+git
+```
+
+In your terminal and seeing if help text comes up
 
 
 ## Setting up ssh keys

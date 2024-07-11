@@ -69,7 +69,10 @@ in your terminal! If you don't have Python, we'll need to [install it](https://w
 
 Then we'll practice doing a "hello world" program in Python, with
 ```
-python
+python3
+>>> print("Hello")
+```
+which should print "Hello" :)
 
 ## Setting up with a text editor
 

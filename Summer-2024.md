@@ -66,7 +66,7 @@
 - _Reading Prep:_
    - [The binary black hole explorer: on-the-fly visualizations of precessing binary black holes](https://arxiv.org/abs/1811.06552)
 
-- More setup of our coding environments 
+- More setup of our coding environments [Link to package we'll install](https://vijayvarma392.github.io/binaryBHexp/) and [our fork of it](https://github.com/mariaokounkova/PCCbinaryBHexp)
 
 **Tuesday:** 
 - Caltech group meeting at 12

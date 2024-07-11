@@ -65,6 +65,7 @@
 **Monday:** 
 - _Reading Prep:_
    - [The binary black hole explorer: on-the-fly visualizations of precessing binary black holes](https://arxiv.org/abs/1811.06552)
+   - [Numerical Relativity](https://drive.google.com/file/d/15D5OnQjuYdhD5RKUNjKJnlfQePmt1PAp/view?usp=drive_link) Chapters 1 and 2 if you like! 
 
 - More setup of our coding environments [Link to package we'll install](https://vijayvarma392.github.io/binaryBHexp/) and [our fork of it](https://github.com/mariaokounkova/PCCbinaryBHexp)
 

@@ -74,6 +74,15 @@ python3
 ```
 which should print "Hello" :)
 
+
+## Installing python libraries
+
+Try
+```
+pip3 install --user matplotlib
+```
+in the terminal! 
+
 ## Setting up with a text editor
 
 Some nice programs to use to write and edit code! 

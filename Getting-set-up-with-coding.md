@@ -76,9 +76,11 @@ which should print "Hello" :)
 
 ## Setting up with a text editor
 
-Sublime: [Download](https://www.sublimetext.com/) with a nice graphical user interface
+Some nice programs to use to write and edit code! 
 
-You can go old school and use `vim` 
+Sublime: [Download](https://www.sublimetext.com/) with a nice graphical user interface. Also, there's PyCharm, Eclipse, Atom, and XCode, among others.
+
+You can also go old school and use `vim` 
 Here’s a short introduction to Vim:
 
 ### Starting Vim
@@ -165,10 +167,6 @@ Vim has built-in help that can be very useful:
   ```sh
   :help topic
   ```
-
-### Conclusion
-
-Vim can seem intimidating at first due to its different modes and extensive set of commands. However, with practice, it becomes a powerful tool for efficient text editing. Start with these basic commands and gradually explore more advanced features as you become comfortable.
 
 ## Setting up ssh keys
 

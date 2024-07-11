@@ -140,6 +140,12 @@ pip3 install --user numpy
 pip3 install --user scipy
 ```
 
+Make sure we have the libraries installed by adding, for example
+```
+import matplotlib
+```
+in your hello.py file and running it, or trying to import from an interactive python environment. 
+
 ## Setting up with a text editor
 
 Some nice programs to use to write and edit code! 
@@ -233,6 +239,8 @@ Vim has built-in help that can be very useful:
   ```sh
   :help topic
   ```
+
+
 
 ## Setting up ssh keys
 

@@ -57,6 +57,8 @@ We'll be doing a lot of coding in a shell (or "terminal" environment), which on 
 
 These commands provide a good starting point for navigating and managing files in a Unix-like operating system using the terminal. (In addition to the Terminal on OSX, I also like to use [ITerm2](https://iterm2.com/))
 
+_At this point, put in your resume / CV that you are familiar with Unix and bash shell_
+
 ## Setting up Python
 
 To check whether you already have Python installed, try typing

@@ -85,6 +85,13 @@ pip3 install --user matplotlib
 ```
 in the terminal! (or maybe `pip` instead of `pip3`)
 
+and then try
+
+```
+pip3 install --user numpy
+pip3 install --user scipy
+```
+
 ## Setting up with a text editor
 
 Some nice programs to use to write and edit code! 

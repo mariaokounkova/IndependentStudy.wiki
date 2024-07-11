@@ -1,6 +1,6 @@
 ## Getting a shell environment
 
-We'll be doing a lot of coding in a shell (or "terminal" environment), which on OSX can be found as "Terminal" and on Windows as ____ .Here are some useful commands! 
+We'll be doing a lot of coding in a shell (or "terminal" environment), which on OSX can be found as "Terminal" and on Windows as [Windows Terminal](https://learn.microsoft.com/en-us/windows/terminal/). Here are some useful commands, which we'll practice together once we have everyone's shell set up! 
 
 1. **`ls`** - Lists files and directories in the current directory.
    ```bash
@@ -55,31 +55,24 @@ We'll be doing a lot of coding in a shell (or "terminal" environment), which on 
    cat file.txt
    ```
 
-These commands provide a good starting point for navigating and managing files in a Unix-like operating system using the terminal. 
+These commands provide a good starting point for navigating and managing files in a Unix-like operating system using the terminal. (In addition to the Terminal on OSX, I also like to use [ITerm2](https://iterm2.com/))
 
 ## Setting up Python
 
-To check whether you already have Python installed, try typing "python3" in your terminal! 
+To check whether you already have Python installed, try typing
+```
+python3
+``` 
+in your terminal! If you don't have Python, we'll need to [install it](https://www.python.org/downloads/).
+
+## Setting up with a text editor
+
+
 
 ## Setting up ssh keys
 
 To set up your ssh, following [the instructions here](https://github.com/sxs-collaboration/spec/wiki/Configure-your-secure-shell) for "Create your keypair" and "Share your public key" (stop at "Configuring ssh", which we'll do after we've discussed vim. 
 
-## Vim tutorial
-
-Before we ssh into wheeler, we'll need to edit our `.ssh/config` file. To edit files from the terminal, the easiest program to use is `vim`, which should be available on macs with xtools, and can be [added to windows](https://www.vim.org/download.php). 
-
-[Here is a wonderful tutorial to get you started with vim](https://www.openvim.com/)
-
-In terms of the commands we need to know, 
-* `vim file_name` will open a file in vim
-* Pressing `i` will get you into "INSERT" mode, where you can edit text (moving around with the arrow keys to start)
-* Hitting `esc + : + w` will save your work get you our of "INSERT" mode and into "READ" mode. 
-* `esc + : + x` will quit with saving the file
-* `esc + : + q` will just quit
-* `esc + : + q : !` will quit and not save your edits
-
-Then there are more advanced commands, [available here](https://vim.rtorr.com/)
 
 
 

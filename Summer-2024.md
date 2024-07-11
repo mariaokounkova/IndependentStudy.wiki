@@ -42,7 +42,7 @@
 - Caltech group meeting at 12
 
 
-### Week 3: Introduction to numerical relativity
+### Week 3: Getting set up with coding
 
 **Monday:** 
 - _Reading Prep:_
@@ -59,4 +59,16 @@
    - [SXS Catalog paper](https://arxiv.org/abs/1904.04831)
 
 - Set up our coding environments 
-- Discussing SXS catalog paper
+
+### Week 4: More coding and numerical relativity! 
+
+**Monday:** 
+- _Reading Prep:_
+   - [The binary black hole explorer: on-the-fly visualizations of precessing binary black holes](https://arxiv.org/abs/1811.06552)
+
+- More setup of our coding environments 
+
+**Tuesday:** 
+- Caltech group meeting at 12
+
+

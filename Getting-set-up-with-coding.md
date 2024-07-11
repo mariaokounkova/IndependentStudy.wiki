@@ -55,6 +55,54 @@ We'll be doing a lot of coding in a shell (or "terminal" environment), which on 
    cat file.txt
    ```
 
+Certainly! Here's a shorter guide focused on finding words in files and filenames using `find` and `grep`:
+
+### Finding Words in Files and Filenames
+
+#### Using `find`:
+
+1. **Search for Words in Filenames:**
+
+   ```sh
+   find . -type f -name "*keyword*"
+   ```
+
+   Replace `keyword` with the term you're searching for in filenames.
+
+2. **Search for Words in Files:**
+
+   ```sh
+   find . -type f -exec grep -H "pattern" {} +
+   ```
+
+   Replace `"pattern"` with the word or pattern you want to search for within files.
+
+#### Using `grep`:
+
+1. **Search for Words in Files:**
+
+   ```sh
+   grep -r "pattern" directory
+   ```
+
+   Replace `"pattern"` with the word or pattern you want to search for within files.
+
+### Example Usage:
+
+- **Find files containing the word "example" in filenames:**
+
+  ```sh
+  find . -type f -name "*example*"
+  ```
+
+- **Search for the word "important" in all files within the current directory and its subdirectories:**
+
+  ```sh
+  grep -r "important" .
+  ```
+
+This concise guide should help you quickly find words in both filenames and files themselves using `find` and `grep` commands in Unix-like systems.
+
 These commands provide a good starting point for navigating and managing files in a Unix-like operating system using the terminal. (In addition to the Terminal on OSX, I also like to use [ITerm2](https://iterm2.com/))
 
 _At this point, put in your resume / CV that you are familiar with Unix and bash shell_

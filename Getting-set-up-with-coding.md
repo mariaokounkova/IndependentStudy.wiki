@@ -77,11 +77,13 @@ which should print "Hello" :)
 
 ## Installing python libraries
 
+Using [pip](https://pypi.org/project/pip/)!
+
 Try
 ```
 pip3 install --user matplotlib
 ```
-in the terminal! 
+in the terminal! (or maybe `pip` instead of `pip3`)
 
 ## Setting up with a text editor
 

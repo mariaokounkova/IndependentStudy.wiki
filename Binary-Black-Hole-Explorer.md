@@ -6,9 +6,9 @@ python3 -mvenv virtualenv
 source virtualenv/bin/activate
 pip install -r requirements.txt
 ```
-which is also documented in the file `python_environment.md`
+which is also documented in the file `python_environment.md`. You may need to downgrade your python version in order to do get the surrogate `NRSur7dq2` code reqs to install.
 
-We'll eed to install [ffmpeg](https://ffmpeg.org/) and ensure that it's in our PATH. This can be done either from the website, or from packages like homebrew. 
+We'll need to install [ffmpeg](https://ffmpeg.org/) and ensure that it's in our PATH. This can be done either from the website, or from packages like homebrew. 
 
 Once you have an executable, you have the option to move it into the bin directory of the virtual environment, in `PCCbinaryBHexp/.virtualenv/bin` 
 

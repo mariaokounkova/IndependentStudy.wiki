@@ -1,3 +1,5 @@
+## Setup
+
 In the `PCCbinaryBHexp` directory, in order to create a Python virtual environment and install the correct packages, run
 ```
 python3 -mvenv .virtualenv
@@ -6,8 +8,13 @@ pip install -r requirements.txt
 ```
 which is also documented in the file `python_environment.md`
 
+We'll eed to install [ffmpeg](https://ffmpeg.org/) and ensure that it's in our PATH. This can be done either from the website, or from packages like homebrew. 
+
+Once you have an executable, you have the option to move it into the bin directory of the virtual environment, in `PCCbinaryBHexp/.virtualenv/bin` 
+
 Then to test whether it worked, run 
 
 ```
-./binaryBHexp --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0
+./binaryBHexp --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4
 ```
+which should create a movie file named test.mp4

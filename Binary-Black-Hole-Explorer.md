@@ -1,3 +1,12 @@
+## Getting the code
+
+We'll first want to get our version of the code at https://github.com/mariaokounkova/PCCbinaryBHexp
+
+You can clone the repository with 
+```
+git clone git@github.com:mariaokounkova/PCCbinaryBHexp.git
+```
+
 ## Setup
 
 In the `PCCbinaryBHexp` directory, in order to create a Python virtual environment and install the correct packages, run
@@ -22,3 +31,16 @@ or
 python3 binaryBHexp --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4
 ```
 which should create a movie file named test.mp4
+
+## Modifying the code
+
+In order to make modifications to the code, you'll want to make your own branch for development, which can be done (in the code directory) with 
+
+```
+git checkout -b your_branch_name
+```
+
+Then in the future you can push your branch to github with 
+```
+git push -u origin your_branch_name
+```

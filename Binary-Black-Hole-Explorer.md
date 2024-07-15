@@ -23,7 +23,7 @@ You may get an error when installing about gsl, meaning that you don't have the 
 brew install gsl
 ```
 
-We'll need to install [ffmpeg](https://ffmpeg.org/) and ensure that it's in our PATH. This can be done either from the website, or from packages like homebrew. 
+We'll need to install [ffmpeg](https://ffmpeg.org/) and ensure that it's in our PATH. This can be done either from the website, or from packages like homebrew. Optionally, you can download the binary from the website, and move the executable into `virtualenv/bin` 
 
 Once you have an executable, you have the option to move it into the bin directory of the virtual environment, in `PCCbinaryBHexp/virtualenv/bin` 
 

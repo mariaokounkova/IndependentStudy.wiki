@@ -17,6 +17,12 @@ pip install -r requirements.txt
 ```
 which is also documented in the file `python_environment.md`. You may need to downgrade your python version in order to do get the surrogate `NRSur7dq2` code reqs to install.
 
+You may get an error when installing about gsl, meaning that you don't have the GNU Scientific Library installed. On OSX, we can do this using [homebrew](https://brew.sh/), first installing homebrew and then running
+
+```
+brew install gsl
+```
+
 We'll need to install [ffmpeg](https://ffmpeg.org/) and ensure that it's in our PATH. This can be done either from the website, or from packages like homebrew. 
 
 Once you have an executable, you have the option to move it into the bin directory of the virtual environment, in `PCCbinaryBHexp/virtualenv/bin` 

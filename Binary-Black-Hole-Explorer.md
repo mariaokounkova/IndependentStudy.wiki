@@ -10,7 +10,7 @@ which is also documented in the file `python_environment.md`. You may need to do
 
 We'll need to install [ffmpeg](https://ffmpeg.org/) and ensure that it's in our PATH. This can be done either from the website, or from packages like homebrew. 
 
-Once you have an executable, you have the option to move it into the bin directory of the virtual environment, in `PCCbinaryBHexp/.virtualenv/bin` 
+Once you have an executable, you have the option to move it into the bin directory of the virtual environment, in `PCCbinaryBHexp/virtualenv/bin` 
 
 Then to test whether it worked, run 
 

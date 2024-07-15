@@ -9,8 +9,6 @@ git clone git@github.com:mariaokounkova/PCCbinaryBHexp.git
 
 ## Setup
 
-To get a working version, we'll need matplotlib 3.3.4 and python 3.6. 
-
 In the `PCCbinaryBHexp` directory, in order to create a Python virtual environment and install the correct packages, run
 ```
 python3 -mvenv virtualenv

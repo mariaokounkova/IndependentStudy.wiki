@@ -27,7 +27,12 @@ We'll need to install [ffmpeg](https://ffmpeg.org/) and ensure that it's in our 
 
 Once you have an executable, you have the option to move it into the bin directory of the virtual environment, in `PCCbinaryBHexp/virtualenv/bin` 
 
-Then to test whether it worked, run 
+To test your environment, do 
+```
+python3 simple_test.py
+``` 
+
+Then to test binary black hole explorer, run 
 
 ```
 ./binaryBHexp --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4
@@ -36,7 +41,7 @@ or
 ```
 python3 binaryBHexp --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4
 ```
-which should create a movie file named test.mp4
+which should create a movie file named test.mp4, but we'll need to update the code and make changes as it generates errors
 
 ## Modifying the code
 

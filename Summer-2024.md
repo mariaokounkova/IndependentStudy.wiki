@@ -72,4 +72,17 @@
 **Tuesday:** 
 - Caltech group meeting at 12
 
+**Thursday:** 
+- Masha was out
 
+### Week 5: Our first Python visualizations
+
+**Monday:** 
+- _Reading Prep:_
+  - [Surrogate model paper](https://arxiv.org/abs/1905.09300)
+- _Code Prep:_
+  - Continue trying to install git and be able to do `git clone git@github.com:mariaokounkova/PCCbinaryBHexp.git`
+- Get to run the `simple_test.py` file in `PCCbinaryBHexp` to make an animation
+
+**Tuesday:** 
+- Caltech group meeting at 12

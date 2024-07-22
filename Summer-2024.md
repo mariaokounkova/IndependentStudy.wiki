@@ -80,8 +80,9 @@
 **Monday:** 
 - _Reading Prep:_
   - [Surrogate model paper](https://arxiv.org/abs/1905.09300)
-- _Code Prep:_
-  - Continue trying to install git and be able to do `git clone git@github.com:mariaokounkova/PCCbinaryBHexp.git`
+  - [More info on Kerr spacetime](https://arxiv.org/pdf/0706.0622) (see Sec. 4 for Kerr-Schild coordinates) and [here](https://www.roma1.infn.it/teongrav/onde19_20/kerr.pdf) (see Sec. 21.6)
+- Using [https://arxiv.org/](arXiv)
+- Continue trying to install git and be able to do `git clone git@github.com:mariaokounkova/PCCbinaryBHexp.git`
 - Get to run the `simple_test.py` file in `PCCbinaryBHexp` to make an animation
 
 **Tuesday:** 

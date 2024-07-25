@@ -6,6 +6,10 @@ You can clone the repository with
 ```
 git clone git@github.com:mariaokounkova/PCCbinaryBHexp.git
 ```
+to update any code, go into the repository and do 
+```
+git pull -r
+```
 
 ## Setup
 

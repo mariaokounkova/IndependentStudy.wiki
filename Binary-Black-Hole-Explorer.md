@@ -37,13 +37,8 @@ python3 simple_test.py
 ``` 
 
 Then to test binary black hole explorer, run 
-
 ```
-./binaryBHexp --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4
-```
-or 
-```
-python3 binaryBHexp --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4
+python3 simple_binaryBHexp.py --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4
 ```
 which should create a movie file named test.mp4, but we'll need to update the code and make changes as it generates errors
 

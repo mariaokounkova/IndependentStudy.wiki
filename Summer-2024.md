@@ -95,7 +95,10 @@
 
 **Monday:** 
 - _Reading Prep:_
-  - [Surrogate model paper](https://arxiv.org/abs/1905.09300)
+  - [Surrogate model paper](https://arxiv.org/abs/1905.09300) [Masha's notes on the paper](https://drive.google.com/file/d/1jxb26uOpL1TKzruQpjuSLVtBGlxbscpi/view?usp=sharing)
   - [More info on Kerr spacetime](https://arxiv.org/pdf/0706.0622) (see Sec. 4 for Kerr-Schild coordinates) and [here](https://www.roma1.infn.it/teongrav/onde19_20/kerr.pdf) (see Sec. 21.6)
 - _Code Prep:_
   - For `python3 simple_binaryBHexp.py --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4`, edit simple_binaryBHexp.py in your text editor to get rid of the grid or change the background color, or even add a background image! 
+
+- Going through the surrogate model paper
+- Going through the code to see what functions are called, and where the surrogate model is called :) 

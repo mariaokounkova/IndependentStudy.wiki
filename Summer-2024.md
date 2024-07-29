@@ -102,3 +102,5 @@
 
 - Going through the surrogate model paper
 - Going through the code to see what functions are called, and where the surrogate model is called :) 
+
+- [Surrogate model code](https://github.com/sxs-collaboration/gwsurrogate/tree/master)

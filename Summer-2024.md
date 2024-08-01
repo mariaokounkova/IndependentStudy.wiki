@@ -120,4 +120,4 @@
   - For `python3 simple_binaryBHexp.py --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4`, edit simple_binaryBHexp.py in your text editor to get rid of the grid or change the background color, or even add a background image! 
 
 **Tuesday:** 
-- NO Caltech group meeting!!!
+- We'll meet at Caltech and look around :) 

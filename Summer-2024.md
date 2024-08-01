@@ -116,7 +116,7 @@
 
 **Monday:** 
 - _Code Prep:_
-  - trace the `simple_binaryBHexp.py` code for questions about what's going on (google and ChatGPT are your friend :) )
+  - trace the `simple_binaryBHexp.py` code for questions about what's going on (google and ChatGPT are your friend :) ) Start with `BBH_animation(args.q, args.chiA, args.chiB, args.save_file)`
   - For `python3 simple_binaryBHexp.py --q 1 --chiA 0.0 0.0 -0.0 --chiB 0.0 0.0 0.0 --save_file test.mp4`, edit simple_binaryBHexp.py in your text editor to get rid of the grid or change the background color, or even add a background image! 
 
 **Tuesday:** 

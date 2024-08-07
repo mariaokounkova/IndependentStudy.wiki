@@ -121,3 +121,7 @@
 
 **Tuesday:** 
 - We'll meet at Caltech and look around :) 
+
+**Thursday:**
+- _Code Prep:_ 
+  - Collect any questions you have about the `gw_binaryBHexp.py` code

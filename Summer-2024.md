@@ -125,3 +125,8 @@
 **Thursday:**
 - _Code Prep:_ 
   - Collect any questions you have about the `gw_binaryBHexp.py` code
+- Working on posters [Poster Slides](https://drive.google.com/file/d/15-8eOMb35cyDHR019I66BFHXttDZ_jxF/view?usp=drive_link)  [Example Poster](https://drive.google.com/file/d/1E5koEirUXlkMMV5CT7RLS4zYiT3NMqlz/view?usp=sharing)
+
+### Week 8: Posters! 
+
+  - [Kerr-Schild metric](https://drive.google.com/file/d/15MQ2qbtDpn7pn7MrAnw9AFwJu3eqe_k-/view?usp=sharing)

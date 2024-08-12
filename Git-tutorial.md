@@ -1,1 +1,8 @@
 This page is all about learning about git and github! 
+
+To make a new repository (a place where you version control a coding project), go to https://github.com/, and hit "new". Give your repo a name and a description, do Add a README file (this is where you can add code documentation), .gitignore is a useful way to tell git what files to ignore in the repository folder (not version control), and you can choose a license if you want (like MIT license which is popular for scientific software, or "None")
+
+Then you'll have your new repository! It should have filed LICENSE (if you chose a license) and README.md in it so far! 
+
+
+

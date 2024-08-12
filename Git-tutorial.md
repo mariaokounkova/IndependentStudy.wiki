@@ -93,4 +93,7 @@ git checkout main
 ```
 
 
-Now let's practice making a pull request for collaborative coding! 
+Now let's practice making a pull request for collaborative coding! Let's make a new branch with 
+```
+git checkout -b "goodbye"
+```

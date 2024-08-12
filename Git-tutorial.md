@@ -77,6 +77,11 @@ Then do `git diff` to see how your changes differ from the last commit. Now type
 git add hello.py
 ```
 
-to add the file for committing 
+to add the file for committing, and then go through the `git commit` procedure again. Now `git status` should be clean and say we're 1 commit ahead of origin/main, so we can do 
+```
+git push
+```
+
+
 
 

@@ -8,4 +8,7 @@ Now, on your computer, in your terminal, maybe in your home directory if you wan
 
 `git clone [the url you just copied]`
 
-You'll need to enter the ssh password you set up (not your computer password). If it says `Receiving objects: 100%`, when we're all good! 
+You'll need to enter the ssh password you set up (not your computer password). If it says `Receiving objects: 100%`, when we're all good! Now you should see a folder with your repository name! `cd` into the folder and check that your LICENSE and README.md files are there
+
+
+

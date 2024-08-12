@@ -15,7 +15,8 @@ Type `git log` to see the list of commits, and your initial commit, and `git sta
 ```On branch main
 Your branch is up to date with 'origin/main'.
 
-nothing to commit, working tree clean```
+nothing to commit, working tree clean
+```
 
 Now let's make a sample hello world code file in this folder, like 
 

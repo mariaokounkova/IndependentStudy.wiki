@@ -66,3 +66,9 @@ You'll be taken to a text editor in the terminal. On the first line, type someth
 Now `git log` should show you your initial commit and your new commit
 
 Then do `git push` and see it be added to github! 
+
+Now `git status` should be clean. 
+
+Let's change our `hello.py` file with `print("Hello Universe!")` instead, and save it on your computer. 
+
+Then do `git diff` to see how your changes differ from the last commit

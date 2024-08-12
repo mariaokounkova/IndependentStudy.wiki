@@ -64,3 +64,5 @@ git commit
 You'll be taken to a text editor in the terminal. On the first line, type something about the commit, and on the third line, add any info! 
 
 Now `git log` should show you your initial commit and your new commit
+
+Then do `git push` and see it be added to github! 

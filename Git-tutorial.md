@@ -1,6 +1,6 @@
 This page is all about learning about git and github! 
 
-First configure git with 
+First configure git in the terminal with 
 ```
 git config --global user.email "[you@example.com](mailto:you@example.com)"
 git config --global user.name "Your Name"

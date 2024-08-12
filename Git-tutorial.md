@@ -1,5 +1,11 @@
 This page is all about learning about git and github! 
 
+First configure git with 
+```
+git config --global user.email "[you@example.com](mailto:you@example.com)"
+git config --global user.name "Your Name"
+```
+
 To make a new repository (a place where you version control a coding project), go to https://github.com/, and hit "new". Give your repo a name and a description, do Add a README file (this is where you can add code documentation), .gitignore is a useful way to tell git what files to ignore in the repository folder (not version control), and you can choose a license if you want (like MIT license which is popular for scientific software, or "None")
 
 Then you'll have your new repository! It should have filed LICENSE (if you chose a license) and README.md in it so far! 
@@ -48,4 +54,10 @@ Your branch is up to date with 'origin/main'.
 Changes to be committed:
   (use "git restore --staged <file>..." to unstage)
         new file:   hello.py
+```
+
+Then to commit the file, do 
+
+```
+git commit
 ```

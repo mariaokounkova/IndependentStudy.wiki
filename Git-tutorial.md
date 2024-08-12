@@ -35,7 +35,17 @@ Untracked files:
 nothing added to commit but untracked files present (use "git add" to track)
 ```
 
-Let's add our file by doing 
+Let's add our file to git by doing 
 ```
 git add hello.py
+```
+which will now give with `git status`
+
+```
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   hello.py
 ```

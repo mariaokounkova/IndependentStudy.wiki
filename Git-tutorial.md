@@ -4,5 +4,4 @@ To make a new repository (a place where you version control a coding project), g
 
 Then you'll have your new repository! It should have filed LICENSE (if you chose a license) and README.md in it so far! 
 
-
-
+Now, on your computer, in your terminal, maybe in your home directory if you want, you can clone your code! Hit the button that says "<> Code", and then make sure you're on the SSH tab, and copy the URL (that looks like git@github.com:[your_account]/[your_repository_name]

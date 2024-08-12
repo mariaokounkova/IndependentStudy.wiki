@@ -97,3 +97,5 @@ Now let's practice making a pull request for collaborative coding! Let's make a 
 ```
 git checkout -b "goodbye"
 ```
+
+Then make a change to the `hello.py` file, add it, commit it, and then do `git push`, which will require you to do `git push --set-upstream origin goodbye`

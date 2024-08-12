@@ -12,4 +12,6 @@ You'll need to enter the ssh password you set up (not your computer password). I
 
 Type `git log` to see the list of commits, and your initial commit, and `git status` to show that so far, we have nothing to commit!
 
-Now let's make a sample hello world code file
+Now let's make a sample hello world code file in this folder, like 
+
+`print("Hello world!")` and name the file `hello.py`

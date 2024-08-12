@@ -61,3 +61,4 @@ Then to commit the file, do
 ```
 git commit
 ```
+You'll be taken to a text editor in the terminal. On the first line, type something about the commit, and on the third line, add any info! 

@@ -10,5 +10,6 @@ Now, on your computer, in your terminal, maybe in your home directory if you wan
 
 You'll need to enter the ssh password you set up (not your computer password). If it says `Receiving objects: 100%`, when we're all good! Now you should see a folder with your repository name! `cd` into the folder and check that your LICENSE and README.md files are there. You can see the hidden git files with `ls -a`
 
+Type `git log` to see the list of commits, and your initial commit, and `git status` to show that so far, we have nothing to commit!
 
-
+Now let's make a sample hello world code file

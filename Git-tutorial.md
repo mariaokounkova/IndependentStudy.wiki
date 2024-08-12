@@ -7,3 +7,5 @@ Then you'll have your new repository! It should have filed LICENSE (if you chose
 Now, on your computer, in your terminal, maybe in your home directory if you want, you can clone your code! On github, hit the button that says "<> Code", and then make sure you're on the SSH tab, and copy the URL (that looks like git@github.com:[your_account]/[your_repository_name]. Then clone your code with 
 
 `git clone [the url you just copied]`
+
+If it says `Receiving objects: 100%`, when we're all good! 

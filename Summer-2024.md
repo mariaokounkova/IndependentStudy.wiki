@@ -136,3 +136,4 @@
   - Think of a topic
   - Download a template you like
 - Optional: [Kerr-Schild metric](https://drive.google.com/file/d/15MQ2qbtDpn7pn7MrAnw9AFwJu3eqe_k-/view?usp=sharing)
+- Tutorial on using git! 

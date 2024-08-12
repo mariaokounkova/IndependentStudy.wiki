@@ -15,3 +15,5 @@ Type `git log` to see the list of commits, and your initial commit, and `git sta
 Now let's make a sample hello world code file in this folder, like 
 
 `print("Hello world!")` and name the file `hello.py`
+
+Now, `git status` will tell you 

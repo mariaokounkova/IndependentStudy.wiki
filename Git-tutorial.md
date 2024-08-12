@@ -81,7 +81,15 @@ to add the file for committing, and then go through the `git commit` procedure a
 ```
 git push
 ```
+to add the changes to github 
 
-
+Let's say I wanted to go back to saying `hello world` instead. Then I could do 
+```
+git checkout [the hash of the second commit]
+```
+in order to checkout that code version, and get back to the most recent code version with 
+```
+git checkout main
+```
 
 

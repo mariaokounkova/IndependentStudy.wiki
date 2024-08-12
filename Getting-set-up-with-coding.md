@@ -59,9 +59,7 @@ These commands provide a good starting point for navigating and managing files i
 
 _At this point, put in your resume / CV that you are familiar with Unix and bash shell_
 
-## Finding Words in Files and Filenames
-
-### Using `find`:
+### Finding Words in Files and Filenames
 
 1. **Search for Words in Filenames:**
 
@@ -79,8 +77,6 @@ _At this point, put in your resume / CV that you are familiar with Unix and bash
 
    Replace `"pattern"` with the word or pattern you want to search for within files.
 
-### Using `grep`:
-
 1. **Search for Words in Files:**
 
    ```sh
@@ -88,8 +84,6 @@ _At this point, put in your resume / CV that you are familiar with Unix and bash
    ```
 
    Replace `"pattern"` with the word or pattern you want to search for within files.
-
-### Example Usage:
 
 - **Find files containing the word "example" in filenames:**
 

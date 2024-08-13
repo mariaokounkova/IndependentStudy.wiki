@@ -129,7 +129,7 @@
 
 ### Week 8: Posters! 
 
-** Monday:**
+**Monday:**
 - _Code Prep:_
   - Make a binary black hole explorer movie you like :) 
 - _Poster Prep:_
@@ -137,3 +137,11 @@
   - Download a template you like
 - Optional: [Kerr-Schild metric](https://drive.google.com/file/d/15MQ2qbtDpn7pn7MrAnw9AFwJu3eqe_k-/view?usp=sharing)
 - Tutorial on using git! 
+
+
+**Tuesday:** 
+- Caltech group meeting at 12
+
+**Thursday:**
+- Poster brainstorm and sign-up! 
+

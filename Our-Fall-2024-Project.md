@@ -2,7 +2,7 @@ Our main goal: Improve upon [binary black hole explorer](https://arxiv.org/abs/1
 
 Setting up:
 - Check out the [PCCbinaryBHexp](https://github.com/mariaokounkova/PCCbinaryBHexp) repo! Make a branch for yourself if you like! 
-- Run the steps given in `README.md` to set up your virtual environment! 
+- Run the steps given in `README.md` to set up your virtual environment! (Note that you will need the GNU scientific library installed for some of the packages!)
 - Run a test with 
 ```python3 Generate_Visualization_Data.py --q 1 --chiA 0 0 0 --chiB 0 0 0 --save_directory gw_strain_data```
 to generate some data for a non-spinning, equal mass black hole merger

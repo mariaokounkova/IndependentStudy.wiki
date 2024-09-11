@@ -1,3 +1,7 @@
+Always feel free to come to Caltech group meetings! Tuesday 12 pm - 1 pm in [Cahill](https://www.google.com/maps/place/Cahill+Center+for+Astronomy+and+Astrophysics/@34.1356888,-118.1261064,15z/data=!4m2!3m1!1s0x0:0x53f2b4e67b2bc249?sa=X&ved=1t:2428&ictx=111) (also [online at this link](https://meet.google.com/tcr-kfpa-ewz) - you will need to use your `black-holes.org` account to sign in)
+
+If you need to catch up on the learning check out our [learning page](https://github.com/mariaokounkova/IndependentStudy/wiki/Summer-2024)
+
 Our main goal: Improve upon [binary black hole explorer](https://arxiv.org/abs/1811.06552) and make our visualizations look something like [this](https://www.youtube.com/watch?v=5AkT4bPk-00)
 
 Setting up:

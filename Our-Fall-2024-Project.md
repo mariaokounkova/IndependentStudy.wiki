@@ -5,7 +5,7 @@ If you need to catch up on the learning check out our [learning page](https://gi
 Our main goal: Improve upon [binary black hole explorer](https://arxiv.org/abs/1811.06552) and make our visualizations look something like [this](https://www.youtube.com/watch?v=5AkT4bPk-00)
 
 Setting up:
-- Check out the [PCCbinaryBHexp](https://github.com/mariaokounkova/PCCbinaryBHexp) repo! Make a branch for yourself if you like! 
+- Clone the [PCCbinaryBHexp](https://github.com/mariaokounkova/PCCbinaryBHexp) repo with `git clone git@github.com:mariaokounkova/PCCbinaryBHexp.git` (if you had it from the summer, just move your old one to another directory or rename it). Make a branch for yourself if you like! 
 - Run the steps given in `README.md` to set up your virtual environment! (Note that you will need the GNU scientific library installed for some of the packages!)
 - Run a test with 
 ```python3 Generate_Visualization_Data.py --q 1 --chiA 0 0 0 --chiB 0 0 0 --save_directory gw_strain_data```

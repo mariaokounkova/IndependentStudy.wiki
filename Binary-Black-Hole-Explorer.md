@@ -19,9 +19,9 @@ python3 -mvenv virtualenv
 source virtualenv/bin/activate
 pip install -r requirements.txt
 ```
-which is also documented in the file `python_environment.md`. You may need to downgrade your python version in order to do get the surrogate `NRSur7dq2` code reqs to install.
+which is also documented in the file `python_environment.md`. You may need to downgrade your python version in order to do get the surrogate `NRSur7dq2` code reqs to install. If `NRSur7dq2` fails, try running pip through python3: 
 
-You may get an error when installing about gsl, meaning that you don't have the GNU Scientific Library installed. On OSX, we can do this using [homebrew](https://brew.sh/), first installing homebrew and then running
+You may get an error when installing about gsl, meaning that you don't have the GNU Scientific Library installed. On OSX, we can do this using [homebrew](https://brew.sh/), first installing homebrew and then running `python3 -m pip install -r requirements.txt`.
 
 ```
 brew install gsl
